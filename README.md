@@ -59,12 +59,12 @@ Ramulus connects external coding Agents natively through their own entry points 
 
 Whether you are reaching out about open-source contributions, ecosystem partnerships, commercial licensing, or security, feel free to contact the appropriate channel below:
 
-| Channel | Email | Scope / 用途 |
-| --- | --- | --- |
-| **Partnerships & General** | [`hello@ramulus.dev`](mailto:hello@ramulus.dev) | Partnerships, business inquiries & community · 商业合作、通用联系与社区交流 |
-| **Licensing & Legal** | [`legal@ramulus.dev`](mailto:legal@ramulus.dev) | Commercial licensing, trademark permissions & legal · 商业许可、商标授权与法务 |
-| **Engineering & Open Source** | [`dev@ramulus.dev`](mailto:dev@ramulus.dev) | Maintainer contact & technical collaboration · 开源协作与开发者技术联系 |
-| **Security (Private)** | [`security@ramulus.dev`](mailto:security@ramulus.dev) | Private vulnerability disclosure (avoid public issues) · 安全漏洞私密上报 |
-| **Personal** | [`xyy271892@gmail.com`](mailto:xyy271892@gmail.com) | Direct personal contact · 个人联系邮箱 |
+| Channel | Contact & Scope / 联系邮箱与用途 |
+| --- | --- |
+| **Partnerships & General** | [`hello@ramulus.dev`](mailto:hello@ramulus.dev) — Partnerships, business inquiries & community · 商业合作、通用联系与社区交流 |
+| **Licensing & Legal** | [`legal@ramulus.dev`](mailto:legal@ramulus.dev) — Commercial licensing, trademark permissions & legal · 商业许可、商标授权与法务 |
+| **Engineering & Open Source** | [`dev@ramulus.dev`](mailto:dev@ramulus.dev) — Maintainer contact & technical collaboration · 开源协作与开发者技术联系 |
+| **Security (Private)** | [`security@ramulus.dev`](mailto:security@ramulus.dev) — Private vulnerability disclosure (avoid public issues) · 安全漏洞私密上报 |
+| **Personal** | [`xyy271892@gmail.com`](mailto:xyy271892@gmail.com) — Direct personal contact · 个人联系邮箱 |
 
 > For Ramulus commercial licensing, enterprise use, or brand permissions, please email [`legal@ramulus.dev`](mailto:legal@ramulus.dev) or [`hello@ramulus.dev`](mailto:hello@ramulus.dev). Please report any security vulnerabilities privately to [`security@ramulus.dev`](mailto:security@ramulus.dev).
