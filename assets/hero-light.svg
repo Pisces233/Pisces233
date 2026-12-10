@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 264" width="920" height="264" role="img" aria-label="Pisces233 — Creator of Ramulus">
+  <title>Pisces233 — Creator of Ramulus</title>
+  <defs>
+    <linearGradient id="surfaceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbfcfa"/>
+      <stop offset="60%" stop-color="#f6faf7"/>
+      <stop offset="100%" stop-color="#eef5f0"/>
+    </linearGradient>
+    <radialGradient id="ambientGlow" cx="84%" cy="16%" r="52%">
+      <stop offset="0%" stop-color="#276952" stop-opacity="0.10"/>
+      <stop offset="65%" stop-color="#276952" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#276952" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f9fcf9"/>
+    </linearGradient>
+    <linearGradient id="hostGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e7f1eb"/>
+      <stop offset="100%" stop-color="#dcebe2"/>
+    </linearGradient>
+    <linearGradient id="markBg" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f4f7f5"/>
+    </linearGradient>
+    <linearGradient id="markFg" x1="32%" y1="12%" x2="72%" y2="92%">
+      <stop offset="0%" stop-color="#1d2722"/>
+      <stop offset="100%" stop-color="#276952"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#276952" fill-opacity="0.09"/>
+    </pattern>
+    <clipPath id="outerClip">
+      <rect x="1" y="1" width="918" height="262" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <rect x="1" y="1" width="918" height="262" rx="22" fill="url(#surfaceGrad)"/>
+    <rect x="500" y="0" width="420" height="264" fill="url(#dotGrid)"/>
+    <rect x="1" y="1" width="918" height="262" rx="22" fill="url(#ambientGlow)"/>
+  </g>
+  <rect x="1" y="1" width="918" height="262" rx="22" fill="none" stroke="#d6e0d8" stroke-width="1.2"/>
+
+  <!-- Left column -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Eyebrow pill -->
+    <rect x="40" y="34" width="174" height="26" rx="13" fill="#e7f1eb" stroke="#c3ded0" stroke-width="1"/>
+    <circle cx="55" cy="47" r="6" fill="#236c45" fill-opacity="0.16"/>
+    <circle cx="55" cy="47" r="3.2" fill="#236c45"/>
+    <text x="67" y="51" font-size="11" font-weight="600" letter-spacing="0.6" fill="#22604b">CREATOR OF RAMULUS</text>
+
+    <!-- Name -->
+    <text x="40" y="106" font-size="40" font-weight="700" letter-spacing="-0.8" fill="#1d2722">Pisces233</text>
+
+    <!-- Subtitle -->
+    <text x="40" y="138" font-size="15.5" font-weight="500" fill="#2f3d36">Building local-first systems &amp; multi-agent developer tools.</text>
+    <text x="40" y="162" font-size="13.5" font-weight="400" fill="#57655e">Open-source maintainer · Partnerships &amp; commercial licensing welcome.</text>
+
+    <!-- Bottom capsule pills -->
+    <g font-size="12" font-weight="500" fill="#22604b">
+      <rect x="40" y="192" width="98" height="30" rx="15" fill="#ffffff" stroke="#d6e0d8" stroke-width="1"/>
+      <text x="89" y="211" text-anchor="middle">Local-First</text>
+
+      <rect x="147" y="192" width="122" height="30" rx="15" fill="#ffffff" stroke="#d6e0d8" stroke-width="1"/>
+      <text x="208" y="211" text-anchor="middle">Agent Tooling</text>
+
+      <rect x="278" y="192" width="138" height="30" rx="15" fill="#ffffff" stroke="#d6e0d8" stroke-width="1"/>
+      <text x="347" y="211" text-anchor="middle">TypeScript · Rust</text>
+
+      <rect x="425" y="192" width="98" height="30" rx="15" fill="#e7f1eb" stroke="#c3ded0" stroke-width="1"/>
+      <text x="474" y="211" text-anchor="middle">Apache-2.0</text>
+    </g>
+  </g>
+
+  <!-- Right architectural centerpiece -->
+  <g>
+    <rect x="564" y="30" width="316" height="204" rx="18" fill="url(#cardGrad)" stroke="#d6e0d8" stroke-width="1.1"/>
+
+    <!-- Ramulus emblem -->
+    <g transform="translate(580, 44) scale(0.28)">
+      <path fill="url(#markBg)" d="M 50 2 C 92 2, 98 8, 98 50 C 98 92, 92 98, 50 98 C 8 98, 2 92, 2 50 C 2 8, 8 2, 50 2 Z"/>
+      <path fill="none" stroke="#c3ded0" stroke-width="3.2" d="M 50 2.9 C 91.1 2.9, 97.1 8.9, 97.1 50 C 97.1 91.1, 91.1 97.1, 50 97.1 C 8.9 97.1, 2.9 91.1, 2.9 50 C 2.9 8.9, 8.9 2.9, 50 2.9 Z"/>
+      <path fill="url(#markFg)" d="M 46.8 80 C 43.4 80, 41.2 77.6, 41.4 73.6 C 41.9 59, 45.6 43.2, 53.6 32.4 C 59.4 24.6, 67.2 20.8, 76.2 19.6 C 77.8 19.4, 78.7 20.4, 78.4 22 C 76.4 33.8, 70.6 44.4, 61.8 50.8 C 55.2 55.6, 51.6 60.4, 51.2 73.6 C 51 77.6, 49.4 80, 46.8 80 Z M 37 54.6 C 29.4 49.8, 24 40.4, 23.4 28.4 C 23.3 26.8, 24.4 25.8, 26 26.2 C 35.4 28.8, 41.2 35.8, 41.8 46.8 C 42 51.4, 39.8 56.2, 37 54.6 Z"/>
+    </g>
+
+    <text x="617" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1d2722">Ramulus</text>
+    <text x="864" y="62" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11.5" fill="#276952">ramulus.dev</text>
+
+    <line x1="580" y1="84" x2="864" y2="84" stroke="#e4ece6" stroke-width="1"/>
+
+    <!-- Curved coordination connectors -->
+    <g fill="none" stroke="#9ec4b0" stroke-width="1.6" stroke-linecap="round">
+      <path d="M 686 158 C 708 158, 704 112, 726 112"/>
+      <path d="M 686 158 L 726 158"/>
+      <path d="M 686 158 C 708 158, 704 204, 726 204"/>
+    </g>
+
+    <!-- Left Host hub -->
+    <rect x="580" y="128" width="106" height="60" rx="14" fill="url(#hostGrad)" stroke="#b7d7c5" stroke-width="1.1"/>
+    <text x="633" y="154" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#183326">Local Host</text>
+    <text x="633" y="172" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#276952">SQLite · E2EE</text>
+    <circle cx="686" cy="158" r="3" fill="#276952"/>
+
+    <!-- Right stacked capability nodes -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#1d2722">
+      <rect x="726" y="96" width="138" height="32" rx="11" fill="#f6faf7" stroke="#d6e0d8" stroke-width="1"/>
+      <circle cx="742" cy="112" r="3" fill="#236c45"/>
+      <text x="753" y="116">18+ CLI Agents</text>
+
+      <rect x="726" y="142" width="138" height="32" rx="11" fill="#f6faf7" stroke="#d6e0d8" stroke-width="1"/>
+      <circle cx="742" cy="158" r="3" fill="#2e5f94"/>
+      <text x="753" y="162">Multi-Client SDK</text>
+
+      <rect x="726" y="188" width="138" height="32" rx="11" fill="#f6faf7" stroke="#d6e0d8" stroke-width="1"/>
+      <circle cx="742" cy="204" r="3" fill="#9a5514"/>
+      <text x="753" y="208">Rust OS Driver</text>
+    </g>
+  </g>
+</svg>

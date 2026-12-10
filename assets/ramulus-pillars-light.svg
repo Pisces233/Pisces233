@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 138" width="920" height="138" role="img" aria-label="Ramulus Architecture Pillars">
+  <title>Ramulus Architecture Pillars</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Card 1: Native Agent Adapters -->
+    <g transform="translate(1, 1)">
+      <rect width="217" height="136" rx="18" fill="#fbfcfa" stroke="#d6e0d8" stroke-width="1.1"/>
+      <rect x="18" y="18" width="34" height="34" rx="10" fill="#e7f1eb" stroke="#c3ded0" stroke-width="1"/>
+      <g transform="translate(26, 26)" fill="none" stroke="#276952" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="4" cy="4" r="2.2"/>
+        <circle cx="14" cy="4" r="2.2"/>
+        <circle cx="9" cy="14" r="2.2"/>
+        <path d="M 5.6 5.6 L 8 11.8 M 12.4 5.6 L 10 11.8"/>
+      </g>
+      <text x="18" y="75" font-size="13.5" font-weight="600" fill="#1d2722">Native Agent Adapters</text>
+      <text x="18" y="97" font-size="11.5" fill="#57655e">18+ external CLI adapters &amp;</text>
+      <text x="18" y="114" font-size="11.5" fill="#57655e">custom ACP, zero intrusion.</text>
+    </g>
+
+    <!-- Card 2: Unified Host & SDK -->
+    <g transform="translate(235, 1)">
+      <rect width="217" height="136" rx="18" fill="#fbfcfa" stroke="#d6e0d8" stroke-width="1.1"/>
+      <rect x="18" y="18" width="34" height="34" rx="10" fill="#eaf1f8" stroke="#c6d9ec" stroke-width="1"/>
+      <g transform="translate(26, 26)" fill="none" stroke="#2e5f94" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2.5" width="14" height="9.5" rx="2"/>
+        <path d="M 6 15.5 L 12 15.5 M 9 12 L 9 15.5"/>
+      </g>
+      <text x="18" y="75" font-size="13.5" font-weight="600" fill="#1d2722">Unified Host &amp; SDK</text>
+      <text x="18" y="97" font-size="11.5" fill="#57655e">Desktop, Mobile, Web &amp; CLI</text>
+      <text x="18" y="114" font-size="11.5" fill="#57655e">over one typed Host contract.</text>
+    </g>
+
+    <!-- Card 3: E2EE Remote & Relay -->
+    <g transform="translate(469, 1)">
+      <rect width="217" height="136" rx="18" fill="#fbfcfa" stroke="#d6e0d8" stroke-width="1.1"/>
+      <rect x="18" y="18" width="34" height="34" rx="10" fill="#e7f1eb" stroke="#c3ded0" stroke-width="1"/>
+      <g transform="translate(26, 26)" fill="none" stroke="#236c45" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 9 2 L 15.5 4.8 V 9.4 C 15.5 13 12.7 15.6 9 16.8 C 5.3 15.6 2.5 13 2.5 9.4 V 4.8 L 9 2 Z"/>
+        <path d="M 6.5 9.3 L 8.2 11 L 11.8 7.4"/>
+      </g>
+      <text x="18" y="75" font-size="13.5" font-weight="600" fill="#1d2722">E2EE Remote &amp; Relay</text>
+      <text x="18" y="97" font-size="11.5" fill="#57655e">LAN, Tailscale &amp; Noise E2EE</text>
+      <text x="18" y="114" font-size="11.5" fill="#57655e">with Ed25519 Host pinning.</text>
+    </g>
+
+    <!-- Card 4: Native System Drivers -->
+    <g transform="translate(703, 1)">
+      <rect width="216" height="136" rx="18" fill="#fbfcfa" stroke="#d6e0d8" stroke-width="1.1"/>
+      <rect x="18" y="18" width="34" height="34" rx="10" fill="#f7efe6" stroke="#e6d3bd" stroke-width="1"/>
+      <g transform="translate(26, 26)" fill="none" stroke="#9a5514" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2.5" width="14" height="13" rx="2.5"/>
+        <path d="M 5.5 7 L 8 9.2 L 5.5 11.4 M 9.5 11.4 L 12.5 11.4"/>
+      </g>
+      <text x="18" y="75" font-size="13.5" font-weight="600" fill="#1d2722">Native System Drivers</text>
+      <text x="18" y="97" font-size="11.5" fill="#57655e">MIT Rust computer driver,</text>
+      <text x="18" y="114" font-size="11.5" fill="#57655e">browser CDP &amp; lease guards.</text>
+    </g>
+  </g>
+</svg>
